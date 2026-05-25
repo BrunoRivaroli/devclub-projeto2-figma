@@ -1,0 +1,135 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  margin: 47px 0px 178px 42px;
+  cursor: pointer;
+
+}
+
+.header-box {
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0.88px;
+  margin-right: 32px;
+  color: #17233D;
+  text-align: center;
+}
+
+.button-header {
+  width: 124px;
+  height: 51px;
+  border-radius: 10px;
+  background: #6FBF44;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+#logo-page {
+  margin-left: 121px;
+  width: 595.18px;
+  height: 500px;
+  display: inline-block;
+}
+
+section {
+  display: inline-block;
+  margin-left: 84.82px;
+}
+
+h1 {
+  width: 582px;
+  font-weight: 700;
+  font-size: 62px;
+  letter-spacing: 0.6px;
+  line-height: 82px;
+  color: #161A49;
+
+}
+
+p {
+  width: 493px;
+  margin-top: 47px;
+  margin-bottom: 55px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 33px;
+  letter-spacing: 0.5px;
+  color: #4B505A;
+  ;
+}
+
+#link-main {
+  font-weight: 500;
+  color: #6FBF44;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+@media screen and (max-width: 900px) {
+
+  .header-box {
+    display: none;
+  }
+
+  header {
+    margin-bottom: 83px;
+  }
+
+  .button-header {
+    position: fixed;
+    right: 15px;
+    top: 17px;
+    width: 91px;
+    height: 31px;
+    font-size: 12px;
+    border-radius: 6px;
+  }
+
+
+  #logo-page {
+    display: block;
+    position: fixed;
+    top: 490px;
+    width: 312px;
+    height: 288px;
+    margin: 0 39px;
+
+
+  }
+
+  section {
+    display: block;
+    margin: auto 0;
+    width: 100vw;
+    height: auto;
+  }
+
+
+  h1 {
+    font-size: 30px;
+    text-align: center;
+    width: 278px;
+    line-height: 30px;
+    margin: 83px 55px 0 57px;
+  }
+
+  p {
+    text-align: center;
+    width: 304px;
+    height: 165px;
+    margin: 29px 43px 26px 43px;
+
+  }
+
+  #link-main {
+    margin: 26px 139px 59px;
+  }
+}
